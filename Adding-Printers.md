@@ -1,0 +1,1 @@
+# Guidelines for adding printer parameters
